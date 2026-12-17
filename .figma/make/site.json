@@ -1,0 +1,10 @@
+{
+  "description": "Discover and binge-watch premium short dramas on a sleek mobile platform designed for users aged 18-40, offering personalized recommendations and seamless streaming.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
