@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-37%25-orange)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 DramaVerse 是一个短剧流媒体 App 的移动端全流程 UI 原型：60+ 屏幕覆盖启动引导、登录注册、订阅支付、剧集浏览与播放、直播、下载、评论互动与全部异常/空状态，基于 React 18 + Vite 6 + Tailwind CSS 4 + Radix UI 组件套件。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
