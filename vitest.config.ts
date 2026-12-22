@@ -16,7 +16,7 @@ export default defineConfig(async (env: ConfigEnv): Promise<UserConfig> => {
         reporter: ["text"],
         include: ["src/app/components/ui/use-mobile.ts", "src/app/components/ui/utils.ts", "src/app/App.tsx"],
         exclude: ["src/**/*.d.ts", "src/main.tsx", "**/*.test.*", "**/__tests__/**"],
-        thresholds: {"statements": 15, "branches": 15, "functions": 8, "lines": 17},
+        thresholds: {"statements": 35, "branches": 43, "functions": 25, "lines": 37},
       },
     },
   };
