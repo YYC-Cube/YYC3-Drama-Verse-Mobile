@@ -24,6 +24,21 @@
 
 DramaVerse 是一个短剧流媒体 App 的移动端全流程 UI 原型：60+ 屏幕覆盖启动引导、登录注册、订阅支付、剧集浏览与播放、直播、下载、评论互动与全部异常/空状态，基于 React 18 + Vite 6 + Tailwind CSS 4 + Radix UI 组件套件。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
+## 🌍 设计语言 · Design Language
+
+**双语全局全维度覆盖 / Bilingual global coverage in all dimensions**
+
+- 当前语种 / Current language：**中文 / Chinese**（默认显示 / default display）
+- 副语种 / Secondary language：English
+- 可安装 YYC³ 自研语言包 / Installable YYC³ self-developed i18n package：
+
+```bash
+npm i @yyc3/i18n-core
+```
+
+> `@yyc3/i18n-core` 是 YYC³（YanYuCloudCube）智能应用链中的国际化基础设施层，为整个生态提供多语言、AI 翻译、MCP 协议集成能力——YYC³ 生态「五高五标五化五维」核心理念在国际化领域的具体落地。
+> `@yyc3/i18n-core` is the i18n infrastructure layer of the YYC³ (YanYuCloudCube) intelligent application chain, providing multilingual support, AI translation and MCP protocol integration — a concrete implementation of the YYC³ "Five-High, Five-Standard, Five-Transformation, Five-Dimension" philosophy.
+
 ## 特性
 
 - **60+ 屏幕的单文件状态机**（`src/app/App.tsx`，2298 行）：`SCREENS` 枚举 + `SCREEN_LABELS` 分组导航，从 Splash/Onboarding 到 Design System 页面的完整用户旅程。
