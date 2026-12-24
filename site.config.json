@@ -1,10 +1,15 @@
 {
-  "description": "Discover and binge-watch premium short dramas on a sleek mobile platform designed for users aged 18-40, offering personalized recommendations and seamless streaming.",
+  "description": "面向移动端的精品短剧发现、观看与追剧平台。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 短剧宇宙 · DramaVerse",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
