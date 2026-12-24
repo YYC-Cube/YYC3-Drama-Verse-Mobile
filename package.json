@@ -4,6 +4,7 @@
   "version": "0.0.1",
   "type": "module",
   "packageManager": "pnpm@10.27.0",
+  "keywords": ["yyc3-drama-verse-mobile", "ai-family", "coverage-gated", "drama", "entertainment", "mobile", "storytelling", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "build": "vite build --config vite.figma.config.ts",
     "dev": "vite --config vite.figma.config.ts",
